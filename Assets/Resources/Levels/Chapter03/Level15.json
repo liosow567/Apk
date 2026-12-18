@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "name": "崩塌",
+    "author": "Huilang Studio",
+    "difficulty": "困难",
+    "act": "第 十五 幕",
+    "order": 15
+  },
+  "palette": {
+    "top": "E6E2DC",
+    "side": "4A3F3C",
+    "accent": "8C3A32",
+    "scarf": "9A948F",
+    "cold": true,
+    "ash": true
+  },
+  "camera": {
+    "az": 16,
+    "el": 40,
+    "dist": 27,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.6
+  },
+  "year": "路开始碎了",
+  "caption": "我脚下，已经不是原来的路。",
+  "coach": "长按那面屏墙，把它翻开。后面藏着通往对岸的参照。",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.0,
+      "y": 1.2,
+      "z": 3.6,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Bear"
+    },
+    {
+      "id": "w",
+      "type": "ScreenWall",
+      "x": -2.2,
+      "y": 2.0,
+      "z": 0.8,
+      "w": 2.0,
+      "h": 2.6,
+      "d": 0.3,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "SlidingBase",
+      "x": 0.6,
+      "y": 1.2,
+      "z": -1.0,
+      "w": 2.2,
+      "h": 1.0,
+      "d": 2.2,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": 3.4,
+      "y": 1.2,
+      "z": -2.8,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "c",
+      "type": "SlidingBase",
+      "x": 5.6,
+      "y": 1.2,
+      "z": -5.2,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "r"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "r",
+      "to": "c",
+      "solution": {
+        "az": 102,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 6,
+        "tolEl": 8
+      },
+      "requiresRotator": -1,
+      "hint": "翻开屏墙露出参照，再把塔盘转向对岸。",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "b",
+          "alignTo": 1
+        },
+        {
+          "structureId": "c",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "c",
+      "to": "a",
+      "solution": {
+        "az": 240,
+        "el": 34,
+        "ortho": false,
+        "tolAz": 6,
+        "tolEl": 8
+      },
+      "requiresRotator": -1,
+      "hint": "回望来路，它已经塌了。",
+      "hidden": false,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "b",
+          "alignTo": 1
+        },
+        {
+          "structureId": "c",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_bear15",
+      "structureId": "a",
+      "icon": "🧸",
+      "text": "小熊掉了一只耳朵，身上全是灰。我抱着它，像抱着一小把旧时光。它陪你走了好久，久到我都忘了它原来的颜色。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 3,
+    "steps": [
+      "a",
+      "b",
+      "r",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "崩塌",
+    "text": "回廊开始一块块掉下去。我追着你跑，脚下的路却在身后碎成粉末。我不敢回头。",
+    "motif": "Collapse"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "name": "倒钟",
+    "author": "Huilang Studio",
+    "difficulty": "进阶",
+    "act": "第 九 幕",
+    "order": 9
+  },
+  "palette": {
+    "top": "E8E9E4",
+    "side": "3E4A63",
+    "accent": "7C8C9E",
+    "scarf": "8E9AA6",
+    "cold": true
+  },
+  "camera": {
+    "az": 8,
+    "el": 36,
+    "dist": 25,
+    "tx": -0.3,
+    "ty": 1,
+    "tz": 0
+  },
+  "year": "钟上的数字，全反了",
+  "caption": "我够不到那个钟。",
+  "coach": "长按石阶，让它伸上去，够到那只倒转的钟。",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -4.6,
+      "y": 1.2,
+      "z": 3.2,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": -1.4,
+      "y": 1.2,
+      "z": 0.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 1.8,
+      "y": 3.4,
+      "z": -1.4,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4,
+      "prop": "Clock"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 4.2,
+      "y": 3.4,
+      "z": -4.0,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "e"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 104,
+        "el": 34,
+        "ortho": true,
+        "tolAz": 11,
+        "tolEl": 13
+      },
+      "requiresRotator": -1,
+      "hint": "石阶太矮。让它长高，够到那只钟。",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 258,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 10,
+        "tolEl": 12
+      },
+      "requiresRotator": -1,
+      "hint": "这一段，绕到背后去看。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_clock9",
+      "structureId": "b",
+      "icon": "🕰️",
+      "text": "罗马数字变成了反的。XII 在下面，VI 在上面。是钟坏了，还是我站反了？"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 3,
+    "steps": [
+      "a",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "倒钟",
+    "text": "那只落地钟的数字全反了。指针往回走，我伸长石阶去够它，却怎么也读不出现在是几点。",
+    "motif": "BackClock"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "name": "初见",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 一 幕",
+    "order": 1
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 42,
+    "el": 36,
+    "dist": 21,
+    "tx": 0,
+    "ty": 1,
+    "tz": 0
+  },
+  "year": "很多年前 · 一个午后",
+  "caption": "你来的那天，阳光很好。",
+  "coach": "点击脚下的石阶，向她走去。",
+  "playerStart": "a",
+  "goal": "d",
+  "girlAt": "d",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -3.2,
+      "y": 1.2,
+      "z": 3.4,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -1.0,
+      "y": 1.2,
+      "z": 1.2,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "prop": "Bear"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 1.4,
+      "y": 1.2,
+      "z": -0.6,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "prop": "Tree"
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 3.6,
+      "y": 1.2,
+      "z": -2.2,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "c"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [],
+  "flashbacks": [
+    {
+      "id": "fb_bear",
+      "structureId": "b",
+      "icon": "🧸",
+      "text": "这只小熊，她走到哪儿都要带着。那时它雪白，比我还先认识你。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 3,
+    "steps": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "mural": {
+    "title": "初见",
+    "text": "你来的那天，整个世界都是暖的。我抱着你，觉得往后每一天都会这样亮。",
+    "motif": "Cradle"
+  }
+}

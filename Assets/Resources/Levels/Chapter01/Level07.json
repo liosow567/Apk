@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "name": "回头",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 七 幕",
+    "order": 7
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 350,
+    "el": 40,
+    "dist": 25,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.8
+  },
+  "year": "你最后一次回头",
+  "caption": "我终于追上了你。",
+  "coach": "跟着她。别停下。",
+  "playerStart": "a",
+  "goal": "e",
+  "girlAt": "e",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -4.4,
+      "y": 1.2,
+      "z": 3.6,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Photo"
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -2.4,
+      "y": 1.2,
+      "z": 1.0,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "turn",
+      "type": "Rotator",
+      "x": 0.6,
+      "y": 1.2,
+      "z": 0.0,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 2
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 3.6,
+      "y": 1.8,
+      "z": -1.2,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 3.8,
+      "y": 1.8,
+      "z": -4.2,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "e",
+      "type": "Platform",
+      "x": 0.6,
+      "y": 1.2,
+      "z": -6.2,
+      "w": 3.0,
+      "h": 1.4,
+      "d": 3.0
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "b",
+      "to": "turn",
+      "solution": {
+        "az": 128,
+        "el": 36,
+        "ortho": true,
+        "tolAz": 13,
+        "tolEl": 15
+      },
+      "requiresRotator": -1,
+      "hint": "先找到通往塔盘的那束光。",
+      "hidden": false
+    },
+    {
+      "from": "turn",
+      "to": "c",
+      "solution": {
+        "az": 82,
+        "el": 30,
+        "ortho": false,
+        "tolAz": 13,
+        "tolEl": 14
+      },
+      "requiresRotator": 0,
+      "hint": "转动塔盘，再换一种目光。",
+      "hidden": false
+    },
+    {
+      "from": "d",
+      "to": "e",
+      "solution": {
+        "az": 300,
+        "el": 34,
+        "ortho": true,
+        "tolAz": 12,
+        "tolEl": 14
+      },
+      "requiresRotator": -1,
+      "hint": "最后一段，在你身后。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo2",
+      "structureId": "a",
+      "icon": "🖼️",
+      "text": "照片里，我抱着你。你那么小，那么轻。我多想再抱一次——可我不记得，那是哪一年了。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 5,
+    "steps": [
+      "a",
+      "b",
+      "turn",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  "mural": {
+    "title": "回头",
+    "text": "我终于追上了你。你回过头——脸，却是模糊的。我张了张嘴，想喊你的名字，却发现我也想不起来了。",
+    "motif": "TurnBack"
+  },
+  "noGuide": true,
+  "chapterHard": true
+}

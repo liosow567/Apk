@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "name": "学步",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 二 幕",
+    "order": 2
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 20,
+    "el": 34,
+    "dist": 22,
+    "tx": -0.5,
+    "ty": 1,
+    "tz": 0
+  },
+  "year": "你学会走路的那年",
+  "caption": "你总是走在我前面。",
+  "coach": "路断在这里。拖动屏幕，转一转这个世界。",
+  "playerStart": "a",
+  "goal": "d",
+  "girlAt": "d",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -3.0,
+      "y": 1.2,
+      "z": 3.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Note"
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -2.6,
+      "y": 1.2,
+      "z": 0.2,
+      "w": 2.6,
+      "h": 1.4,
+      "d": 2.2
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 1.6,
+      "y": 1.6,
+      "z": -1.2,
+      "w": 2.6,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 3.6,
+      "y": 1.6,
+      "z": -3.8,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 118,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 14,
+        "tolEl": 16
+      },
+      "requiresRotator": -1,
+      "hint": "换一个方位看这两级石阶。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_note",
+      "structureId": "a",
+      "icon": "📝",
+      "text": "墙上歪歪扭扭写着：一二一，一二一。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 3,
+    "steps": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "mural": {
+    "title": "学步",
+    "text": "你松开我的手，摇摇晃晃地，往前走。我在你身后，张开双臂。",
+    "motif": "Footprints"
+  }
+}

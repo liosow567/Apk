@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "name": "忽大忽小",
+    "author": "Huilang Studio",
+    "difficulty": "进阶",
+    "act": "第 十 幕",
+    "order": 10
+  },
+  "palette": {
+    "top": "E8E9E4",
+    "side": "3E4A63",
+    "accent": "7C8C9E",
+    "scarf": "8E9AA6",
+    "cold": true
+  },
+  "camera": {
+    "az": 338,
+    "el": 38,
+    "dist": 26,
+    "tx": 0.2,
+    "ty": 1,
+    "tz": -0.4
+  },
+  "year": "你的年纪乱了",
+  "caption": "一会儿那么高，一会儿又那么小。",
+  "coach": "长按滑动底座，它载着石台移动，让两个你对齐。",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -4.6,
+      "y": 1.2,
+      "z": 3.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Note"
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": -1.6,
+      "y": 1.2,
+      "z": 0.2,
+      "w": 2.6,
+      "h": 1.0,
+      "d": 2.6,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 0.0,
+      "y": 1.7,
+      "z": 0.2,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "q",
+      "type": "Platform",
+      "x": 2.4,
+      "y": 1.7,
+      "z": 0.2,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 4.6,
+      "y": 1.2,
+      "z": -2.6,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.5,
+      "prop": "Photo"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 4.4,
+      "y": 1.2,
+      "z": -5.2,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    },
+    {
+      "from": "p",
+      "to": "q"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "q",
+      "to": "b",
+      "solution": {
+        "az": 92,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 10,
+        "tolEl": 12
+      },
+      "requiresRotator": -1,
+      "hint": "把底座滑过去，让最远的石台贴上对岸。",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 250,
+        "el": 34,
+        "ortho": false,
+        "tolAz": 10,
+        "tolEl": 12
+      },
+      "requiresRotator": -1,
+      "hint": "最后一段藏在透视里。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo10",
+      "structureId": "b",
+      "icon": "🖼️",
+      "text": "镜子里的你比我还高。可一转身，你又矮得够不到我的手。哪个才是我的女儿？"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 5,
+    "steps": [
+      "a",
+      "s",
+      "p",
+      "q",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "忽大忽小",
+    "text": "你有时高过我的肩，有时只到我的腰。我把两个你摆在一起，却分不清，哪一个才是我弄丢的那个。",
+    "motif": "MixedAge"
+  }
+}

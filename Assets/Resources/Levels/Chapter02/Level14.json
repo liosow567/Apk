@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "name": "记不起",
+    "author": "Huilang Studio",
+    "difficulty": "硬核",
+    "act": "第 十四 幕",
+    "order": 14
+  },
+  "palette": {
+    "top": "E8E9E4",
+    "side": "3E4A63",
+    "accent": "7C8C9E",
+    "scarf": "8E9AA6",
+    "cold": true
+  },
+  "camera": {
+    "az": 350,
+    "el": 44,
+    "dist": 28,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.4
+  },
+  "year": "倒数第二格",
+  "caption": "如果我不看，她是不是就不会走。",
+  "coach": "",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -6.0,
+      "y": 1.2,
+      "z": 4.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Photo"
+    },
+    {
+      "id": "f",
+      "type": "InvertedPlatform",
+      "x": -3.4,
+      "y": 1.2,
+      "z": 1.4,
+      "w": 2.9,
+      "h": 1.4,
+      "d": 2.9,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": -0.8,
+      "y": 1.2,
+      "z": -1.0,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": 1.8,
+      "y": 1.2,
+      "z": -2.4,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 3.6,
+      "y": 1.7,
+      "z": -2.4,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 5.6,
+      "y": 1.2,
+      "z": -4.2,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 7.4,
+      "y": 3.0,
+      "z": -6.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "prop": "Note"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 4.6,
+      "y": 3.0,
+      "z": -8.2,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "f"
+    },
+    {
+      "from": "f",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 94,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 6,
+        "tolEl": 8
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 66,
+        "el": 26,
+        "ortho": false,
+        "tolAz": 6,
+        "tolEl": 8
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 238,
+        "el": 34,
+        "ortho": true,
+        "tolAz": 6,
+        "tolEl": 8
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "r",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo14",
+      "structureId": "a",
+      "icon": "🖼️",
+      "text": "照片里，她笑着。我想不起她的脸，却记得她笑的声音。"
+    },
+    {
+      "id": "fb_note14",
+      "structureId": "b",
+      "icon": "📝",
+      "text": "她已经不在了。……这一句，我划掉过，又写回来。写回来的时候，手在抖。我划掉它，是因为不敢信；写回来，是因为不敢忘。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 7,
+    "steps": [
+      "a",
+      "f",
+      "r",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "记不起",
+    "text": "我终于走到了这一格。再往前，是我最不想翻开的那一页。可我已经想不起，为什么要怕它。",
+    "motif": "CrossedOut"
+  },
+  "noGuide": true,
+  "chapterHard": true
+}

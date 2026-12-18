@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "name": "空床",
+    "author": "Huilang Studio",
+    "difficulty": "硬核",
+    "act": "第 二十一 幕",
+    "order": 21
+  },
+  "palette": {
+    "top": "E6E2DC",
+    "side": "4A3F3C",
+    "accent": "8C3A32",
+    "scarf": "9A948F",
+    "cold": true,
+    "ash": true
+  },
+  "camera": {
+    "az": 0,
+    "el": 34,
+    "dist": 28,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.4
+  },
+  "year": "回廊的尽头",
+  "caption": "到这里了。",
+  "coach": "",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.6,
+      "y": 1.2,
+      "z": 4.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "w",
+      "type": "ScreenWall",
+      "x": -3.0,
+      "y": 2.0,
+      "z": 1.6,
+      "w": 2.0,
+      "h": 2.6,
+      "d": 0.3,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "f",
+      "type": "InvertedPlatform",
+      "x": -0.4,
+      "y": 1.2,
+      "z": -0.8,
+      "w": 2.9,
+      "h": 1.4,
+      "d": 2.9,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": 2.0,
+      "y": 1.2,
+      "z": -2.4,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": 4.4,
+      "y": 1.2,
+      "z": -3.8,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 6.0,
+      "y": 1.7,
+      "z": -3.8,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 7.4,
+      "y": 1.2,
+      "z": -5.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 8.6,
+      "y": 3.0,
+      "z": -7.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "prop": "Pill"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 6.0,
+      "y": 3.0,
+      "z": -9.4,
+      "w": 3.2,
+      "h": 1.4,
+      "d": 3.2,
+      "prop": "Photo"
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "f"
+    },
+    {
+      "from": "f",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 100,
+        "el": 26,
+        "ortho": true,
+        "tolAz": 3,
+        "tolEl": 5
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 64,
+        "el": 24,
+        "ortho": false,
+        "tolAz": 3,
+        "tolEl": 5
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 226,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 3,
+        "tolEl": 5
+      },
+      "requiresRotator": -1,
+      "hint": "最后一步：所有错觉，一起归位。",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "f",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_pill21",
+      "structureId": "b",
+      "icon": "💊",
+      "text": "药瓶早就空了。可我还每天把它摆在这里，好像那样她就会回来。其实我知道，不会了。我只是忘了，该停下来。"
+    },
+    {
+      "id": "fb_photo21",
+      "structureId": "c",
+      "icon": "🖼️",
+      "text": "床头柜上的相框是空的。我把那张照片拿出来，又放回去，反反复复。最后，我忘了把它放回哪一个相框。"
+    },
+    {
+      "id": "fb_bear21",
+      "structureId": "a",
+      "icon": "🧸",
+      "text": "空床边还坐着那只小熊。少了一只耳朵，满身是灰。我伸手想把它抱起来——它雪白的样子，我只在你小时候见过。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 7,
+    "steps": [
+      "a",
+      "f",
+      "r",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "空床",
+    "text": "回廊尽头，是一张空床。床头柜上的相框空了，照片不见了。床边坐着那只掉耳朵的小熊，满是灰。我坐下来。阳光照进来，很暖。我想不起来，自己在等谁。",
+    "motif": "EmptyBed"
+  },
+  "noGuide": true,
+  "finale": true,
+  "chapterHard": true
+}

@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "name": "屏后",
+    "author": "Huilang Studio",
+    "difficulty": "硬核",
+    "act": "第 十八 幕",
+    "order": 18
+  },
+  "palette": {
+    "top": "E6E2DC",
+    "side": "4A3F3C",
+    "accent": "8C3A32",
+    "scarf": "9A948F",
+    "cold": true,
+    "ash": true
+  },
+  "camera": {
+    "az": 350,
+    "el": 40,
+    "dist": 28,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.5
+  },
+  "year": "别翻开那一页",
+  "caption": "我知道后面是什么。可我还是想看。",
+  "coach": "",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.4,
+      "y": 1.2,
+      "z": 3.8,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Photo"
+    },
+    {
+      "id": "w",
+      "type": "ScreenWall",
+      "x": -3.0,
+      "y": 2.0,
+      "z": 1.2,
+      "w": 2.0,
+      "h": 2.6,
+      "d": 0.3,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": -0.6,
+      "y": 1.2,
+      "z": -0.6,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": 2.0,
+      "y": 1.2,
+      "z": -2.2,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 3.8,
+      "y": 1.7,
+      "z": -2.2,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 5.6,
+      "y": 1.2,
+      "z": -4.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 6.0,
+      "y": 1.2,
+      "z": -5.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 7.8,
+      "y": 3.0,
+      "z": -7.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "prop": "Note"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 5.0,
+      "y": 3.0,
+      "z": -9.2,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 100,
+        "el": 26,
+        "ortho": true,
+        "tolAz": 5,
+        "tolEl": 7
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 68,
+        "el": 24,
+        "ortho": false,
+        "tolAz": 5,
+        "tolEl": 7
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 232,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 5,
+        "tolEl": 7
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo18",
+      "structureId": "a",
+      "icon": "🖼️",
+      "text": "屏墙后面那张照片，我一直不敢翻。今天，我终于翻开了。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 6,
+    "steps": [
+      "a",
+      "r",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "屏后",
+    "text": "我站在屏墙前，手放在上面很久。后面是我最不想翻开的一页。可我已经想不起，为什么要怕它。",
+    "motif": "FoldWall"
+  },
+  "noGuide": true
+}

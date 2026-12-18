@@ -1,0 +1,53 @@
+name: 构建回廊之诗 APK
+
+# 云端一键打包（game-ci/unity-builder）
+# 使用前需在此仓库 Settings → Secrets and variables → Actions 添加：
+#   UNITY_LICENSE      : Unity Personal/Pro 的 .ulf 许可证文件内容（或 base64）
+#   UNITY_EMAIL        : Unity 账号邮箱
+#   UNITY_PASSWORD     : Unity 账号密码
+# 获取 .ulf：Unity Hub → 账户详情 → 生成许可证文件；或用 unity-license activation 导出。
+# 触发：手动 Actions → Run workflow，或推送 tag v*。
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  buildAndroid:
+    name: 构建 Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出工程
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: 缓存 Unity 库
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-
+
+      - name: 构建 APK
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          targetPlatform: Android
+          unityVersion: 2022.3.20f1
+          buildName: 回廊之诗
+          versioning: None
+          # 自定义构建方法（见 Assets/Editor/BuildScript.cs），确保输出文件名可控
+          buildMethod: Huilang.Editor.BuildScript.BuildAndroid
+
+      - name: 上传 APK 产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: 回廊之诗-APK
+          path: build/Android/*.apk
+          if-no-files-found: error

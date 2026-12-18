@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "name": "咿呀",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 三 幕",
+    "order": 3
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 40,
+    "el": 32,
+    "dist": 22,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.5
+  },
+  "year": "你第一次叫我妈妈",
+  "caption": "那三个字，我到老都记得。",
+  "coach": "有些路，只在另一种目光里出现。双指捏合，换一种看的方法。",
+  "playerStart": "a",
+  "goal": "d",
+  "girlAt": "d",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -3.4,
+      "y": 1.2,
+      "z": 2.8,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -1.2,
+      "y": 1.2,
+      "z": 0.6,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4,
+      "prop": "Photo"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 1.0,
+      "y": 2.0,
+      "z": -1.4,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 2.6,
+      "y": 2.0,
+      "z": -4.0,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 46,
+        "el": 40,
+        "ortho": false,
+        "tolAz": 16,
+        "tolEl": 18
+      },
+      "requiresRotator": -1,
+      "hint": "拉近的世界里，远近会骗人。试着切换投影。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo",
+      "structureId": "b",
+      "icon": "🖼️",
+      "text": "摇篮边那张照片，你笑得眼睛都没了。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 3,
+    "steps": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "mural": {
+    "title": "咿呀",
+    "text": "你第一次叫我妈妈。那一声，轻得像羽毛，却落在我心里一辈子。那时候我以为，这样的日子还会有很多很多年。",
+    "motif": "FirstWord"
+  }
+}

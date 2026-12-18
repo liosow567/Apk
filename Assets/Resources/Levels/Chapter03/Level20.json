@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "name": "转身",
+    "author": "Huilang Studio",
+    "difficulty": "硬核",
+    "act": "第 二十 幕",
+    "order": 20
+  },
+  "palette": {
+    "top": "E6E2DC",
+    "side": "4A3F3C",
+    "accent": "8C3A32",
+    "scarf": "9A948F",
+    "cold": true,
+    "ash": true
+  },
+  "camera": {
+    "az": 4,
+    "el": 36,
+    "dist": 28,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.4
+  },
+  "year": "你终于回过头",
+  "caption": "原来，一直是你。",
+  "coach": "",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.6,
+      "y": 1.2,
+      "z": 4.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3,
+      "prop": "Photo"
+    },
+    {
+      "id": "w",
+      "type": "ScreenWall",
+      "x": -3.0,
+      "y": 2.0,
+      "z": 1.6,
+      "w": 2.0,
+      "h": 2.6,
+      "d": 0.3,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "f",
+      "type": "InvertedPlatform",
+      "x": -0.4,
+      "y": 1.2,
+      "z": -0.8,
+      "w": 2.9,
+      "h": 1.4,
+      "d": 2.9,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": 2.0,
+      "y": 1.2,
+      "z": -2.4,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": 4.4,
+      "y": 1.2,
+      "z": -3.8,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 6.0,
+      "y": 1.7,
+      "z": -3.8,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 7.4,
+      "y": 1.2,
+      "z": -5.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 8.6,
+      "y": 3.0,
+      "z": -7.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 6.0,
+      "y": 3.0,
+      "z": -9.4,
+      "w": 3.0,
+      "h": 1.4,
+      "d": 3.0
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "f"
+    },
+    {
+      "from": "f",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 100,
+        "el": 26,
+        "ortho": true,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 64,
+        "el": 24,
+        "ortho": false,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 228,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "r",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_photo20",
+      "structureId": "a",
+      "icon": "🖼️",
+      "text": "照片里年轻的我，抱着小时候的我。我一直以为，那是母亲抱着女儿。现在才懂，那是我抱着——再也回不去的自己。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 7,
+    "steps": [
+      "a",
+      "f",
+      "r",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "转身",
+    "text": "你终于回过头。那张脸——不是你的。是我自己的，年轻时候的我。原来我追的一直是我自己。原来我弄丢的，从来不是你。",
+    "motif": "YoungElla"
+  },
+  "noGuide": true
+}

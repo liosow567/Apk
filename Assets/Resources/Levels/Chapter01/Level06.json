@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "name": "回声",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 六 幕",
+    "order": 6
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 8,
+    "el": 42,
+    "dist": 24,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.5
+  },
+  "year": "你跑过的那条回廊",
+  "caption": "同一个地方，好像走过好多次。",
+  "coach": "先让塔盘归位，再为每一段路找到它唯一的角度。",
+  "playerStart": "a",
+  "goal": "d",
+  "girlAt": "d",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -4.2,
+      "y": 1.2,
+      "z": 3.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -2.2,
+      "y": 1.2,
+      "z": 0.6,
+      "w": 2.6,
+      "h": 1.4,
+      "d": 2.6,
+      "prop": "Bottle"
+    },
+    {
+      "id": "turn",
+      "type": "Rotator",
+      "x": 0.4,
+      "y": 1.2,
+      "z": -0.6,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 3.2,
+      "y": 1.8,
+      "z": -1.6,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 2.0,
+      "y": 1.8,
+      "z": -4.6,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "turn"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "turn",
+      "to": "c",
+      "solution": {
+        "az": 122,
+        "el": 34,
+        "ortho": true,
+        "tolAz": 13,
+        "tolEl": 16
+      },
+      "requiresRotator": 0,
+      "hint": "塔盘要朝对面，光才会接上。",
+      "hidden": false
+    },
+    {
+      "from": "d",
+      "to": "a",
+      "solution": {
+        "az": 250,
+        "el": 38,
+        "ortho": false,
+        "tolAz": 14,
+        "tolEl": 16
+      },
+      "requiresRotator": -1,
+      "hint": "这一段的逻辑，好像绕回了起点。",
+      "hidden": true
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_bottle",
+      "structureId": "b",
+      "icon": "💊",
+      "text": "药瓶上的日期，被我一遍遍擦掉又写上。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 4,
+    "steps": [
+      "a",
+      "b",
+      "turn",
+      "c",
+      "d"
+    ]
+  },
+  "mural": {
+    "title": "回声",
+    "text": "我好像在梦里走过这条走廊。有些话，我记得说过，却想不起是对谁说。",
+    "motif": "Echo"
+  }
+}

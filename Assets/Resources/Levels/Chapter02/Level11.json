@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "name": "两张纸条",
+    "author": "Huilang Studio",
+    "difficulty": "困难",
+    "act": "第 十一 幕",
+    "order": 11
+  },
+  "palette": {
+    "top": "E8E9E4",
+    "side": "3E4A63",
+    "accent": "7C8C9E",
+    "scarf": "8E9AA6",
+    "cold": true
+  },
+  "camera": {
+    "az": 350,
+    "el": 40,
+    "dist": 27,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.5
+  },
+  "year": "写给自己",
+  "caption": "我写给自己的话，越来越不像我写的。",
+  "coach": "滑动底座与伸长石阶，要一起到位。",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.0,
+      "y": 1.2,
+      "z": 3.4,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": -2.0,
+      "y": 1.2,
+      "z": 0.8,
+      "w": 2.6,
+      "h": 1.0,
+      "d": 2.6,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": -0.4,
+      "y": 1.7,
+      "z": 0.8,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 2.0,
+      "y": 1.2,
+      "z": -1.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 4.6,
+      "y": 3.2,
+      "z": -3.2,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4,
+      "prop": "Note"
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 4.4,
+      "y": 3.2,
+      "z": -5.8,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    },
+    {
+      "from": "b",
+      "to": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 112,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 8,
+        "tolEl": 10
+      },
+      "requiresRotator": -1,
+      "hint": "先让底座把石台送过去。",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 64,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 8,
+        "tolEl": 10
+      },
+      "requiresRotator": -1,
+      "hint": "石阶也要伸起来。两个动作，缺一不可。",
+      "hidden": false,
+      "requires": [
+        {
+          "structureId": "e",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_note11",
+      "structureId": "a",
+      "icon": "📝",
+      "text": "别去三楼。——她已经不在了。——后面这句，也是我划掉的。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 5,
+    "steps": [
+      "a",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "两张纸条",
+    "text": "我在纸上写：别去三楼。想了想，又写：她已经不在了。然后我把两行都划掉。我不敢留着它们。",
+    "motif": "NoteDown"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "name": "追上",
+    "author": "Huilang Studio",
+    "difficulty": "硬核",
+    "act": "第 十九 幕",
+    "order": 19
+  },
+  "palette": {
+    "top": "E6E2DC",
+    "side": "4A3F3C",
+    "accent": "8C3A32",
+    "scarf": "9A948F",
+    "cold": true,
+    "ash": true
+  },
+  "camera": {
+    "az": 6,
+    "el": 38,
+    "dist": 28,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.4
+  },
+  "year": "就差一点",
+  "caption": "我快追上你了。别再跑。",
+  "coach": "",
+  "playerStart": "a",
+  "goal": "c",
+  "girlAt": "c",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -5.6,
+      "y": 1.2,
+      "z": 4.0,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "f",
+      "type": "InvertedPlatform",
+      "x": -3.0,
+      "y": 1.2,
+      "z": 1.6,
+      "w": 2.9,
+      "h": 1.4,
+      "d": 2.9,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "r",
+      "type": "Rotator",
+      "x": -0.4,
+      "y": 1.2,
+      "z": -0.8,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8,
+      "movable": true,
+      "movableKind": "RotateY",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "w",
+      "type": "ScreenWall",
+      "x": 1.8,
+      "y": 2.0,
+      "z": -2.4,
+      "w": 2.0,
+      "h": 2.6,
+      "d": 0.3,
+      "movable": true,
+      "movableKind": "Flip",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "s",
+      "type": "SlidingBase",
+      "x": 3.4,
+      "y": 1.2,
+      "z": -3.6,
+      "w": 2.4,
+      "h": 1.0,
+      "d": 2.4,
+      "movable": true,
+      "movableKind": "Slide",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "p",
+      "type": "Platform",
+      "x": 5.0,
+      "y": 1.7,
+      "z": -3.6,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2,
+      "attachTo": "s"
+    },
+    {
+      "id": "e",
+      "type": "Stair",
+      "x": 6.6,
+      "y": 1.2,
+      "z": -5.4,
+      "w": 2.3,
+      "h": 1.2,
+      "d": 2.3,
+      "movable": true,
+      "movableKind": "Extend",
+      "alignTo": 1,
+      "initialStep": 0
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": 8.0,
+      "y": 3.0,
+      "z": -7.0,
+      "w": 2.2,
+      "h": 1.4,
+      "d": 2.2
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 5.4,
+      "y": 3.0,
+      "z": -9.4,
+      "w": 2.8,
+      "h": 1.4,
+      "d": 2.8
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "f"
+    },
+    {
+      "from": "f",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "s"
+    },
+    {
+      "from": "s",
+      "to": "p"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "p",
+      "to": "e",
+      "solution": {
+        "az": 98,
+        "el": 26,
+        "ortho": true,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "w",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "e",
+      "to": "b",
+      "solution": {
+        "az": 64,
+        "el": 24,
+        "ortho": false,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "r",
+          "alignTo": 1
+        },
+        {
+          "structureId": "e",
+          "alignTo": 1
+        },
+        {
+          "structureId": "s",
+          "alignTo": 1
+        }
+      ]
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 230,
+        "el": 32,
+        "ortho": true,
+        "tolAz": 4,
+        "tolEl": 6
+      },
+      "requiresRotator": -1,
+      "hint": "",
+      "hidden": true,
+      "requires": [
+        {
+          "structureId": "f",
+          "alignTo": 1
+        },
+        {
+          "structureId": "w",
+          "alignTo": 1
+        }
+      ]
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_hand19",
+      "structureId": "f",
+      "icon": "🧤",
+      "text": "我伸出手，指尖快要碰到你了。你没回头。你从没回头。是我……一直不敢让你回头。因为只要你不回头，你就还在。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 7,
+    "steps": [
+      "a",
+      "f",
+      "r",
+      "s",
+      "p",
+      "e",
+      "b",
+      "c"
+    ]
+  },
+  "mural": {
+    "title": "追上",
+    "text": "我终于快追上你了。我伸出手，就差一点点。可是走廊塌得比我跑得还快。",
+    "motif": "CatchUp"
+  },
+  "noGuide": true
+}

@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: b7eae3abc605b0985f163bf2c430945e
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+  animations:
+    legacyGenerateAnimations: 0
+  isReadable: 0
+  meshCompression: 0
+  importBlendShapes: 1
+  globalScale: 1
+  useFileScale: 1
+  bakeAxisConversion: 0
+  importVisibility: 1
+  importCameras: 0
+  importLights: 0
+  preserveHierarchy: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

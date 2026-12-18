@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "name": "午后",
+    "author": "Huilang Studio",
+    "difficulty": "入门",
+    "act": "第 五 幕",
+    "order": 5
+  },
+  "palette": {
+    "top": "F2DDB6",
+    "side": "C98357",
+    "accent": "D8A85E",
+    "scarf": "D9763F"
+  },
+  "camera": {
+    "az": 15,
+    "el": 40,
+    "dist": 24,
+    "tx": 0,
+    "ty": 1,
+    "tz": -0.8
+  },
+  "year": "洒满阳光的走廊",
+  "caption": "影子被拉得很长，你追着它跑。",
+  "coach": "一段路，一个角度。慢慢找，不急。",
+  "playerStart": "a",
+  "goal": "e",
+  "girlAt": "e",
+  "structures": [
+    {
+      "id": "a",
+      "type": "Platform",
+      "x": -4.0,
+      "y": 1.2,
+      "z": 3.2,
+      "w": 2.3,
+      "h": 1.4,
+      "d": 2.3
+    },
+    {
+      "id": "b",
+      "type": "Platform",
+      "x": -2.0,
+      "y": 1.2,
+      "z": 0.6,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "c",
+      "type": "Platform",
+      "x": 1.4,
+      "y": 1.8,
+      "z": -0.4,
+      "w": 2.5,
+      "h": 1.4,
+      "d": 2.4,
+      "prop": "Bear"
+    },
+    {
+      "id": "d",
+      "type": "Platform",
+      "x": 1.6,
+      "y": 1.8,
+      "z": -3.4,
+      "w": 2.4,
+      "h": 1.4,
+      "d": 2.4
+    },
+    {
+      "id": "e",
+      "type": "Platform",
+      "x": -1.4,
+      "y": 1.2,
+      "z": -5.2,
+      "w": 2.6,
+      "h": 1.4,
+      "d": 2.4
+    }
+  ],
+  "links": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ],
+  "gaps": [
+    {
+      "from": "b",
+      "to": "c",
+      "solution": {
+        "az": 105,
+        "el": 36,
+        "ortho": true,
+        "tolAz": 13,
+        "tolEl": 15
+      },
+      "requiresRotator": -1,
+      "hint": "第一处错位，往侧下方看。",
+      "hidden": false
+    },
+    {
+      "from": "d",
+      "to": "e",
+      "solution": {
+        "az": 258,
+        "el": 30,
+        "ortho": true,
+        "tolAz": 13,
+        "tolEl": 15
+      },
+      "requiresRotator": -1,
+      "hint": "第二处错位，在相反的方向。",
+      "hidden": false
+    }
+  ],
+  "flashbacks": [
+    {
+      "id": "fb_bear2",
+      "structureId": "c",
+      "icon": "🧸",
+      "text": "小熊的一只耳朵，不知什么时候掉了。我那时没在意——我以为日子还很长。"
+    }
+  ],
+  "triggers": [],
+  "solution": {
+    "optimalSteps": 4,
+    "steps": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  "mural": {
+    "title": "午后",
+    "text": "走廊很长，阳光把我们的影子拉在一起，叠成一小团。那时我信，这样的下午没有尽头。",
+    "motif": "SunlitHall"
+  }
+}
