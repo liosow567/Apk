@@ -94,8 +94,9 @@ namespace Huilang.Poem
                 else
                 {
                     float k = (t - 0.4f) / 0.6f;
-                    transform.position = Vector3.Lerp(from + dir * 1.0f, from, k);
-                    transform.position.y = from.y - Mathf.Sin(k * Mathf.PI) * 1.1f;
+                    Vector3 pos = Vector3.Lerp(from + dir * 1.0f, from, k);
+                    pos.y = from.y - Mathf.Sin(k * Mathf.PI) * 1.1f;
+                    transform.position = pos;
                 }
                 yield return null;
             }
