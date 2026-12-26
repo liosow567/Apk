@@ -54,9 +54,26 @@ namespace Huilang.Poem.Editor
         static void EnsurePipeline()
         {
             var pipeline = AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>(PipelinePath);
+            if (pipeline != null && !HasValidRenderer(pipeline))
+            {
+                // 旧版本 CreateInstance 创建的管线资产缺少 RendererData，会导致 CreatePipeline 空引用
+                GraphicsSettings.defaultRenderPipeline = null;
+                QualitySettings.renderPipeline = null;
+                AssetDatabase.DeleteAsset(PipelinePath);
+                pipeline = null;
+            }
             if (pipeline == null)
             {
-                pipeline = ScriptableObject.CreateInstance<UniversalRenderPipelineAsset>();
+                const string rendererPath = "Assets/Settings/Chapter01_RendererData.asset";
+                var renderer = AssetDatabase.LoadAssetAtPath<UniversalRendererData>(rendererPath);
+                if (renderer == null)
+                {
+                    renderer = ScriptableObject.CreateInstance<UniversalRendererData>();
+                    AssetDatabase.CreateAsset(renderer, rendererPath);
+                    ResourceReloader.ReloadAllNullIn(renderer, UniversalRenderPipelineAsset.packagePath);
+                }
+                // 官方工厂：绑定默认 RendererData 并重载空资源，保证 CreatePipeline 非空
+                pipeline = UniversalRenderPipelineAsset.Create(renderer);
                 // 第一章美术：柔和阴影 + 高分辨率阴影贴图，服务"靠明暗界定边界"
                 pipeline.shadowDistance = 40f;
                 pipeline.renderScale = 1f;
@@ -66,6 +83,13 @@ namespace Huilang.Poem.Editor
             }
             GraphicsSettings.defaultRenderPipeline = pipeline;
             QualitySettings.renderPipeline = pipeline;
+        }
+
+        static bool HasValidRenderer(UniversalRenderPipelineAsset pipeline)
+        {
+            var so = new SerializedObject(pipeline);
+            var prop = so.FindProperty("m_RendererDataList");
+            return prop != null && prop.arraySize > 0 && prop.GetArrayElementAtIndex(0).objectReferenceValue != null;
         }
 
         static void EnsureScene()
