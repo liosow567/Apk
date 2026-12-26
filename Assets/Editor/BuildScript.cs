@@ -1,7 +1,9 @@
 using System.IO;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
+using Huilang.Poem.Editor;
 
 namespace Huilang.Editor
 {
@@ -43,7 +45,7 @@ namespace Huilang.Editor
             PlayerSettings.applicationIdentifier = "com.huilang.poem";
             PlayerSettings.bundleVersion = "0.1.0";
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel26; // Android 8.0+
-            PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevel33;
+            PlayerSettings.Android.targetSdkVersion = (AndroidSdkVersions)33;
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
 
             var report = BuildPipeline.BuildPlayer(opts);
